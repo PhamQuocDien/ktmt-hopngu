@@ -41,9 +41,9 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{max-width:
 <script>
 const courses=[
 {slug:'ktmt',name:'Kiến trúc máy tính và Hợp ngữ',group:'COMPUTER SYSTEMS',state:'ĐANG HỌC',desc:'20 buổi học · Chapter 00–08 · NASM · Bài tập, Mini Test và đề tổng hợp.',path:'courses/ktmt/ktmt.html',symbol:'CPU',tags:['HCMUTE','20 buổi','Assembly']},
-{slug:'cnxhkh',name:'Chủ nghĩa xã hội khoa học',group:'POLITICAL THEORY',state:'ĐÃ TRIỂN KHAI',desc:'CNXHKH UTE Offline V4 · 7 chương · 1.000 câu hỏi · Luyện tập, đề thi và phân tích kết quả.',path:'https://cnxhkh-ute-v4.onrender.com/',symbol:'CN',tags:['CNXHKH','V4','1.000 câu']},
-{slug:'mangmaytinh',name:'Mạng máy tính căn bản',group:'NETWORK ENGINEERING',state:'ĐÃ TRIỂN KHAI',desc:'7 chương · 1.076 câu hỏi · Luyện tập AI 455 câu · Mô phỏng thi và câu cần ôn.',path:'https://mangmaytinh-ute-lms.onrender.com/',symbol:'NET',tags:['NEES330380','7 chương','AI practice']},
-{slug:'tthcm',name:'Tư tưởng Hồ Chí Minh',group:'POLITICAL THEORY',state:'ĐÃ TRIỂN KHAI',desc:'HCMUTE · 6 chương · Luyện theo chương, ngân hàng câu hỏi, thi thử và lịch sử học tập.',path:'https://tthcm-hcmute-6-chuong.onrender.com/',symbol:'TTH',tags:['TTHCM','6 chương','HCMUTE']}
+{slug:'cnxhkh',name:'Chủ nghĩa xã hội khoa học',group:'POLITICAL THEORY',state:'ĐÃ TRIỂN KHAI',desc:'CNXHKH UTE Offline V4 · 7 chương · 1.000 câu hỏi · Luyện tập, đề thi và phân tích kết quả.',path:'https://learnhub-cnxhkh-mylearnhub.vercel.app/',symbol:'CN',tags:['CNXHKH','V4','1.000 câu']},
+{slug:'mangmaytinh',name:'Mạng máy tính căn bản',group:'NETWORK ENGINEERING',state:'ĐÃ TRIỂN KHAI',desc:'7 chương · 1.076 câu hỏi · Luyện tập AI 455 câu · Mô phỏng thi và câu cần ôn.',path:'https://learnhub-mangmaytinh-mylearnhub.vercel.app/',symbol:'NET',tags:['NEES330380','7 chương','AI practice']},
+{slug:'tthcm',name:'Tư tưởng Hồ Chí Minh',group:'POLITICAL THEORY',state:'ĐÃ TRIỂN KHAI',desc:'HCMUTE · 6 chương · Luyện theo chương, ngân hàng câu hỏi, thi thử và lịch sử học tập.',path:'https://learnhub-tthcm-site-mylearnhub.vercel.app/',symbol:'TTH',tags:['TTHCM','6 chương','HCMUTE']}
 ];
 const grid=document.getElementById('courseGrid'),search=document.getElementById('courseSearch');
 const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
